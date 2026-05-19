@@ -1,0 +1,222 @@
+/* Reset Dasar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    background-color: #0b0f19; /* Hitam kebiruan sangat gelap */
+    color: #cbd5e1; /* Teks abu-abu terang */
+}
+
+/* Header */
+header {
+    background-color: #111827; /* Abu-abu gelap industrial */
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 2px solid #38bdf8; /* Garis aksen Baby Blue */
+}
+
+.brand {
+    color: #38bdf8; /* Warna Baby Blue */
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.tagline {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+/* Navigasi Simpel */
+nav {
+    background-color: #1f2937;
+    text-align: center;
+    padding: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Layout Utama (2 Kolom) */
+.main-layout {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 30px;
+}
+
+.content-area {
+    flex: 2; /* Kolom kiri lebih besar untuk artikel & foto */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sidebar-area {
+    flex: 1; /* Kolom kanan untuk logo & aturan */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Komponen Card (Kotak Konten) */
+.card {
+    background-color: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.card h2 {
+    color: #f8fafc;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    border-bottom: 1px solid #1f2937;
+    padding-bottom: 8px;
+}
+
+/* Pengaturan Semua Gambar Konten (Foto 1, 2, 3) */
+.main-img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 15px 0;
+    border: 1px solid #1f2937;
+}
+
+/* Box Spesifikasi Khusus */
+.spek-box {
+    margin-top: 20px;
+    padding: 18px;
+    background-color: #1f2937;
+    border-left: 4px solid #38bdf8;
+    border-radius: 4px;
+}
+
+.spek-box h3 {
+    font-size: 1.1rem;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.spek-box ul {
+    list-style-position: inside;
+    padding-left: 5px;
+}
+
+.spek-box li {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+/* Sidebar Logo Area (Foto 4) */
+.logo-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.sidebar-header h3 {
+    color: #f8fafc;
+    font-size: 1.3rem;
+    margin-bottom: 2px;
+}
+
+.say-name {
+    color: #64748b;
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.sidebar-logo-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1f2937;
+}
+
+/* Aturan Kerja Sama / Tabel */
+.warning-text {
+    color: #ef4444; /* Warna merah peringatan */
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px 8px;
+    text-align: left;
+    border-bottom: 1px solid #1f2937;
+    font-size: 0.9rem;
+}
+
+th {
+    color: #38bdf8;
+    font-weight: 600;
+    width: 35%;
+    vertical-align: top;
+}
+
+td {
+    color: #e2e8f0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 35px;
+    color: #64748b;
+    font-size: 0.85rem;
+    margin-top: 60px;
+    border-top: 1px solid #1f2937;
+    background-color: #111827;
+}
+
+/* Responsif untuk layar HP */
+@media screen and (max-width: 900px) {
+    .main-layout {
+        flex-direction: column;
+    }
+    .sidebar-area {
+        width: 100%;
+    }
+    .brand {
+        font-size: 1.8rem;
+    }
+}
